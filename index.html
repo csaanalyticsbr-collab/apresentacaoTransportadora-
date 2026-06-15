@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreteReal — Inteligência de Margem para Transportadoras</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Fundo Animado -->
+    <div class="bg-layer">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+
+    <!-- Deck Principal -->
+    <div class="deck">
+        <!-- Progresso -->
+        <div class="progress-track"><div class="progress-fill" id="progressBar"></div></div>
+
+        <!-- Área dos Slides -->
+        <div class="slides-area">
+
+            <!-- ========== SLIDE 1: CAPA ========== -->
+            <section class="slide active" data-slide="1">
+                <div class="slide-inner slide-center">
+                    <span class="pill anim-1">FreteReal</span>
+                    <h1 class="hero-title anim-2">Inteligência de Margem<br>para Transportadoras</h1>
+                    <p class="hero-sub anim-3">Descubra o lucro líquido real de cada rota, elimine viagens vazias e tome decisões estratégicas com dados e IA.</p>
+                    <div class="hero-metrics anim-4">
+                        <div class="metric-card"><span class="metric-val">+6,4%</span><span class="metric-lbl">Aumento de Margem</span></div>
+                        <div class="metric-card"><span class="metric-val">-32%</span><span class="metric-lbl">Viagens Vazias</span></div>
+                        <div class="metric-card"><span class="metric-val">100%</span><span class="metric-lbl">Custos Automatizados</span></div>
+                    </div>
+                    <div class="hero-footer anim-5">
+                        <span>🌐 fretereal.vercel.app</span>
+                        <span>Setas ← → para navegar</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== SLIDE 2: PROBLEMA / SOLUÇÃO ========== -->
+            <section class="slide" data-slide="2">
+                <div class="slide-inner">
+                    <span class="tag anim-1">O Cenário do Setor</span>
+                    <h2 class="section-title anim-2">O Vazamento Silencioso de Lucro</h2>
+                    <p class="section-sub anim-3">Planilhas e TMS tradicionais calculam frete, mas escondem a margem líquida real de cada operação.</p>
+                    <div class="two-col anim-4">
+                        <div class="cmp-card cmp-bad">
+                            <div class="cmp-head"><span class="cmp-icon bad">✗</span><h3>Sem FreteReal</h3></div>
+                            <ul>
+                                <li><b>Planilhas manuais confusas:</b> Horas cruzando relatórios de motoristas, postos e pedágios.</li>
+                                <li><b>Margem oculta:</b> Variações de diesel e manutenção comem o lucro sem alerta.</li>
+                                <li><b>Frota ociosa:</b> Caminhões retornam vazios ("bater lata") sem receita.</li>
+                            </ul>
+                        </div>
+                        <div class="cmp-card cmp-good">
+                            <div class="cmp-head"><span class="cmp-icon good">✓</span><h3>Com FreteReal</h3></div>
+                            <ul>
+                                <li><b>Importação instantânea:</b> Upload de XML/CSV do seu TMS com cálculo automático.</li>
+                                <li><b>Custos reais visíveis:</b> Diesel, pedágio, pneus e manutenção descontados por viagem.</li>
+                                <li><b>IA preditiva:</b> Alertas de margem crítica e previsões de demanda futura.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== SLIDE 3: DASHBOARD ========== -->
+            <section class="slide" data-slide="3">
+                <div class="slide-inner">
+                    <span class="tag anim-1">Demonstração Visual</span>
+                    <h2 class="section-title anim-2">Controle Total em uma Única Tela</h2>
+                    <div class="dash anim-3">
+                        <div class="dash-top">
+                            <span class="dash-brand">⚡ Frete<b>Real</b> <small>Transportadora Demo</small></span>
+                            <span class="dash-date"><span class="live-dot"></span> Últimos 30 dias</span>
+                        </div>
+                        <div class="kpi-row">
+                            <div class="kpi active" data-f="all"><span class="kpi-label">Margem Média</span><span class="kpi-num green">29,6%</span><small>Meta: 25%</small></div>
+                            <div class="kpi" data-f="red"><span class="kpi-label">Viagens no Vermelho</span><span class="kpi-num red">5</span><small>R$ 2.910 perdidos</small></div>
+                            <div class="kpi" data-f="yellow"><span class="kpi-label">Frota Ociosa</span><span class="kpi-num yellow">12,5%</span><small>10 caminhões vazios</small></div>
+                        </div>
+                        <div class="dash-bottom">
+                            <div class="dash-table-wrap">
+                                <table class="dtable">
+                                    <thead><tr><th>Rota</th><th>Margem</th><th>Status</th></tr></thead>
+                                    <tbody>
+                                        <tr data-s="red"><td>Sinop (MT) → Santos (SP)</td><td class="red bold">-15,0%</td><td><span class="chip chip-red">Prejuízo</span></td></tr>
+                                        <tr data-s="red"><td>Sorocaba (SP) → Joinville (SC)</td><td class="red bold">-11,2%</td><td><span class="chip chip-red">Prejuízo</span></td></tr>
+                                        <tr data-s="yellow"><td>BH (MG) → Uberlândia (MG)</td><td class="yellow bold">3,2%</td><td><span class="chip chip-yellow">Atenção</span></td></tr>
+                                        <tr data-s="green"><td>Uberlândia (MG) → Santos (SP)</td><td class="green bold">28,4%</td><td><span class="chip chip-green">Saudável</span></td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="dash-chart-wrap">
+                                <h4>Margem por Cliente</h4>
+                                <div class="hbar" data-s="red"><span class="hbar-lbl">AgroNorte</span><div class="hbar-track"><div class="hbar-fill hbar-neg" data-w="36"></div></div><span class="hbar-val red">-18%</span></div>
+                                <div class="hbar" data-s="red"><span class="hbar-lbl">MetalTech</span><div class="hbar-track"><div class="hbar-fill hbar-neg" data-w="22"></div></div><span class="hbar-val red">-11%</span></div>
+                                <div class="hbar" data-s="yellow"><span class="hbar-lbl">Paranaense</span><div class="hbar-track"><div class="hbar-fill hbar-pos" data-w="28"></div></div><span class="hbar-val green">14%</span></div>
+                                <div class="hbar" data-s="green"><span class="hbar-lbl">Sul Express</span><div class="hbar-track"><div class="hbar-fill hbar-pos" data-w="64"></div></div><span class="hbar-val green">32%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== SLIDE 4: SIMULADOR IA ========== -->
+            <section class="slide" data-slide="4">
+                <div class="slide-inner">
+                    <span class="tag anim-1">Previsibilidade</span>
+                    <h2 class="section-title anim-2">Simulador Preditivo de Demanda</h2>
+                    <p class="section-sub anim-3">Arraste os controles para modelar cenários futuros com IA do Google Gemini.</p>
+                    <div class="sim-grid anim-4">
+                        <div class="sim-controls">
+                            <div class="ctrl">
+                                <div class="ctrl-head"><span>Volume de Viagens</span><b id="tripCount">315</b></div>
+                                <input type="range" id="tripSlider" min="100" max="800" value="315">
+                                <div class="ctrl-range"><span>100</span><span>800</span></div>
+                            </div>
+                            <div class="ctrl">
+                                <div class="ctrl-head"><span>Diesel (R$/L)</span><b id="dieselPrice">R$ 5,90</b></div>
+                                <input type="range" id="dieselSlider" min="4.5" max="8.0" step="0.1" value="5.9">
+                                <div class="ctrl-range"><span>R$ 4,50</span><span>R$ 8,00</span></div>
+                            </div>
+                        </div>
+                        <div class="sim-results">
+                            <div class="sim-kpis">
+                                <div class="skpi"><small>Faturamento Bruto</small><b id="projRevenue">R$ 486.000</b></div>
+                                <div class="skpi"><small>Margem Prevista</small><b id="projMargin" class="green">29,6%</b></div>
+                                <div class="skpi"><small>Lucro Líquido</small><b id="projProfit" class="green">R$ 143.856</b></div>
+                            </div>
+                            <div class="sim-chart">
+                                <small>Tendência de Margem</small>
+                                <svg viewBox="0 0 300 80" id="svgChart">
+                                    <line x1="0" y1="20" x2="300" y2="20" stroke="rgba(255,255,255,0.03)"/>
+                                    <line x1="0" y1="40" x2="300" y2="40" stroke="rgba(255,255,255,0.03)"/>
+                                    <line x1="0" y1="60" x2="300" y2="60" stroke="rgba(255,255,255,0.03)"/>
+                                    <defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#10b981" stop-opacity="0.15"/><stop offset="100%" stop-color="#10b981" stop-opacity="0"/></linearGradient></defs>
+                                    <path id="trendArea" d="M0 60 Q75 50 150 45 T300 35 L300 80 L0 80Z" fill="url(#cg)"/>
+                                    <path id="trendLine" d="M0 60 Q75 50 150 45 T300 35" fill="none" stroke="#10b981" stroke-width="2.5"/>
+                                </svg>
+                            </div>
+                            <div class="sim-msg" id="simMsg">🏆 <b>Eficiência Operacional:</b> Margem projetada em 29,6%, acima da meta de 25%. Cenário favorável.</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== SLIDE 5: CONFIG + WHATSAPP ========== -->
+            <section class="slide" data-slide="5">
+                <div class="slide-inner">
+                    <span class="tag anim-1">Configuração</span>
+                    <h2 class="section-title anim-2">Custos, Alertas e Integração TMS</h2>
+                    <p class="section-sub anim-3">Configure uma vez. O FreteReal dispara alertas automáticos no WhatsApp sempre que uma viagem operar abaixo da meta.</p>
+                    <div class="config-grid anim-4">
+                        <div class="cfg-panel">
+                            <div class="cfg-head"><h3>Parâmetros de Custos</h3><span class="cfg-saved">✓ Salvo</span></div>
+                            <div class="cfg-fields">
+                                <label>Diesel (R$/L)<input type="text" value="R$ 5,90" disabled></label>
+                                <label>Manutenção (R$/KM)<input type="text" value="R$ 1,20" disabled></label>
+                                <label>Pneu (R$/KM)<input type="text" value="R$ 0,45" disabled></label>
+                                <label>Margem Alvo<input type="text" value="25%" disabled></label>
+                            </div>
+                            <div class="cfg-api">
+                                <span>API Key TMS <b class="green">Ativo</b></span>
+                                <code>frt_f845449c...7f73222e</code>
+                            </div>
+                            <button class="btn-sim-alert" id="btnSimAlert">⚡ Simular Alerta no Celular</button>
+                        </div>
+                        <div class="phone">
+                            <div class="phone-notch"></div>
+                            <div class="phone-screen">
+                                <div class="wa-bar"><span class="wa-dot">FR</span><div><b>FreteReal Sentinela</b><small>online</small></div></div>
+                                <div class="wa-body" id="waBody">
+                                    <span class="wa-day">HOJE</span>
+                                    <div class="wa-bubble" id="waB1" style="display:none">
+                                        <p class="wa-alert-title">🚨 ALERTA DE MARGEM CRÍTICA</p>
+                                        <p>Rota <b>Sinop → Santos</b> fechou com margem de <b class="red">-15,0%</b>.</p>
+                                        <p class="wa-sm">Custo total: R$ 9.420 · Carga: 42t soja</p>
+                                        <span class="wa-ts">13:12</span>
+                                    </div>
+                                    <div class="wa-typing" id="waTyping" style="display:none"><span></span><span></span><span></span></div>
+                                    <div class="wa-bubble" id="waB2" style="display:none">
+                                        <p>💡 <b>Recomendação IA:</b> Há carga de adubo em Santos com retorno até Cuiabá gerando <b class="green">+18,4%</b> de margem.</p>
+                                        <span class="wa-ts">13:12</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== SLIDE 6: TECNOLOGIA ========== -->
+            <section class="slide" data-slide="6">
+                <div class="slide-inner">
+                    <span class="tag anim-1">Arquitetura</span>
+                    <h2 class="section-title anim-2">Stack Tecnológica e Segurança</h2>
+                    <p class="section-sub anim-3">Infraestrutura moderna, escalável e em conformidade com a LGPD.</p>
+                    <div class="tech-row anim-4">
+                        <div class="tech-card">
+                            <div class="tech-ico blue">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                            </div>
+                            <h3>Interface Ultrarrápida</h3>
+                            <p><b>Next.js 14 + React</b> — Renderização otimizada, responsivo para desktop e mobile.</p>
+                            <p><b>TypeScript</b> — Código seguro, livre de erros em produção.</p>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-ico green">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <h3>Segurança Corporativa</h3>
+                            <p><b>Supabase PostgreSQL</b> — Banco criptografado com backup automático contínuo.</p>
+                            <p><b>Row Level Security</b> — Isolamento absoluto: seus dados nunca se misturam com outros.</p>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-ico purple">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                            </div>
+                            <h3>IA e Infraestrutura</h3>
+                            <p><b>Google Gemini</b> — Modelos preditivos para antecipar custos e tendências.</p>
+                            <p><b>Vercel Edge</b> — 99,9% de uptime, latência mínima em todo o Brasil.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== SLIDE 7: PLANOS ========== -->
+            <section class="slide" data-slide="7">
+                <div class="slide-inner">
+                    <span class="tag anim-1">Transparência</span>
+                    <h2 class="section-title anim-2">Planos que Acompanham sua Frota</h2>
+                    <div class="billing-row anim-3">
+                        <span class="bill-lbl active" id="mLbl">Mensal</span>
+                        <label class="switch"><input type="checkbox" id="billToggle"><span class="slider-toggle"></span></label>
+                        <span class="bill-lbl" id="yLbl">Anual <span class="save-tag">-20%</span></span>
+                    </div>
+                    <div class="plans-row anim-4">
+                        <div class="plan-card">
+                            <small>Pequena Frota</small>
+                            <h3>Starter</h3>
+                            <div class="plan-price">R$ <span class="pv" data-m="149" data-y="119">149</span><span>/mês</span></div>
+                            <hr>
+                            <ul><li>Até 20 veículos</li><li>Import CSV/XML</li><li>Dashboard em tempo real</li><li>Alertas de ociosidade</li><li>Suporte via e-mail</li></ul>
+                        </div>
+                        <div class="plan-card featured">
+                            <div class="pop-badge">Mais Popular</div>
+                            <small>Frota em Crescimento</small>
+                            <h3>Pro</h3>
+                            <div class="plan-price">R$ <span class="pv" data-m="349" data-y="279">349</span><span>/mês</span></div>
+                            <hr>
+                            <ul><li>Até 80 veículos</li><li>Tudo do Starter</li><li><b>Sugestões IA (Gemini)</b></li><li>Módulos Frota + Financeiro</li><li>Alertas via WhatsApp</li><li>Suporte prioritário (4h)</li></ul>
+                        </div>
+                        <div class="plan-card">
+                            <small>Grande Operador</small>
+                            <h3>Business</h3>
+                            <div class="plan-price">R$ <span class="pv" data-m="749" data-y="599">749</span><span>/mês</span></div>
+                            <hr>
+                            <ul><li>Até 200 veículos</li><li>Tudo do Pro</li><li><b>IA Preditiva de Demanda</b></li><li><b>Integração API TMS</b></li><li>Portal exclusivo do Cliente</li><li>Onboarding personalizado</li></ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== SLIDE 8: CTA ========== -->
+            <section class="slide" data-slide="8">
+                <div class="slide-inner slide-center">
+                    <h2 class="hero-title anim-1">Pronto para recuperar o<br>controle da sua lucratividade?</h2>
+                    <p class="hero-sub anim-2">Teste grátis por 14 dias com dados reais da sua transportadora. A IA cuida da importação.</p>
+                    <div class="cta-row anim-3">
+                        <a href="https://fretereal.vercel.app" class="btn-primary" target="_blank">Começar Diagnóstico Gratuito</a>
+                        <button class="btn-outline" id="demoBtn">Agendar Demonstração</button>
+                    </div>
+                    <div class="hero-footer anim-4">
+                        <span>🌐 fretereal.vercel.app</span>
+                        <span>✉️ comercial@fretereal.com.br</span>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Barra de Navegação -->
+        <div class="nav-bar">
+            <button class="nav-btn" id="prevBtn" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="14" height="14"><path d="M15 18l-6-6 6-6"/></svg> Anterior</button>
+            <div class="dots" id="dots"></div>
+            <button class="nav-btn" id="nextBtn">Próximo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="14" height="14"><path d="M9 18l6-6-6-6"/></svg></button>
+            <button class="nav-btn notes-btn" id="notesBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg> Notas</button>
+        </div>
+
+        <!-- Painel de Notas -->
+        <aside class="notes-panel" id="notesPanel">
+            <div class="notes-head"><b>Script do Apresentador</b><span id="closeNotes">✕</span></div>
+            <div class="notes-content" id="notesContent"></div>
+        </aside>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal-overlay" id="modal">
+        <div class="modal-box">
+            <span class="modal-close" id="modalClose">✕</span>
+            <h3>Agendar Reunião</h3>
+            <p>Conecte-se com nosso especialista para fazer uma simulação de custos da sua frota.</p>
+            <input type="text" placeholder="Nome Completo">
+            <input type="email" placeholder="E-mail Corporativo">
+            <input type="tel" placeholder="WhatsApp">
+            <button class="btn-primary">Reservar Horário</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
